@@ -1,0 +1,6 @@
+{
+  "name": "智研清源",
+  "description": "清源山老子文化数字研学一体化平台，整合AI智选推荐、道德经学习、实地研学打卡、文旅智能导览与文创商城。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

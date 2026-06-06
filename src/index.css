@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Long+Cang&family=Noto+Serif+SC:wght@400;600;700;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif SC", Georgia, serif;
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-calligraphy: "Long Cang", cursive;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom classical watercolor backgrounds */
+.bg-rice-paper {
+  background-color: #FAF7F2;
+  background-image: radial-gradient(#F0E9DC 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Scrollbar customization for the simulated phone frame */
+.phone-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.phone-scroll::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+.phone-scroll::-webkit-scrollbar-thumb {
+  background: #E8DDD0;
+  border-radius: 4px;
+}
+.phone-scroll::-webkit-scrollbar-thumb:hover {
+  background: #B79A73;
+}
+
+/* Keyframe animations */
+@keyframes pulseWave {
+  0%, 100% { transform: scale(1); opacity: 0.15; }
+  50% { transform: scale(1.1); opacity: 0.3; }
+}
+
+.animate-pulse-wave {
+  animation: pulseWave 3s infinite ease-in-out;
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 40s infinite linear;
+}
